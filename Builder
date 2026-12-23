@@ -1,0 +1,314 @@
+import java.util.Arrays;
+import java.util.LinkedHashSet;
+import java.util.Scanner;
+
+public class NewAssignment {
+
+    public static void main(String[] args){
+
+        // 1.emp id
+            String company = "Tridin";
+            int year = 2026;
+            int empNumber = 101;
+
+            StringBuffer sb = new StringBuffer();
+
+            sb.append(company)
+                    .append(year)
+                    .append(empNumber);
+
+            System.out.println("Employee ID: " + sb);
+
+
+        //2.mask mobile number
+
+    String mobile = "9876543210";
+
+    StringBuffer sb1 = new StringBuffer(mobile);
+
+        for (int i = 0; i < sb1.length() - 4; i++) {
+        sb1.setCharAt(i, '*');
+    }
+
+        System.out.println("Mobile: " + sb1);
+
+        //3.welcome message
+
+
+        String name = "manikandan";
+        String company1 = "Tridin Software";
+
+        StringBuffer sb2 = new StringBuffer();
+
+        sb2.append("Welcome ")
+                .append(name)
+                .append(" to ")
+                .append(company1)
+                .append("!");
+
+        System.out.println(sb2);
+
+        //4.remove special character from username
+
+        String username = "Arun@123#Dev!";
+
+        StringBuffer sb3 = new StringBuffer();
+
+        for (int i = 0; i < username.length(); i++) {
+
+            char ch = username.charAt(i);
+
+            if (Character.isLetterOrDigit(ch)) {
+                sb3.append(ch);
+            }
+        }
+
+
+        System.out.println("Username: " + sb3);
+
+
+        //5.email address
+        String nam = "mani kandan";
+        String domain = "tridin.com";
+
+        StringBuffer sb4 = new StringBuffer();
+
+        sb4.append(nam.toLowerCase().replace(" ", "."))
+                .append("@")
+                .append(domain);
+
+        System.out.println("Email: " + sb4);
+
+        //6.emp details
+        StringBuffer sb5 = new StringBuffer();
+
+        sb5.append("Employee Name: Mani\n");
+        sb5.append("Employee ID: 101\n");
+        sb5.append("Department: IT\n");
+        sb5.append("Salary: 35000\n");
+
+        System.out.println(sb5);
+
+        //7.update dept
+        StringBuffer sb6 =
+                new StringBuffer("Department: Testing");
+
+        int start = sb6.indexOf("Testing");
+
+        if (start != -1) {
+            sb6.replace(start, start + "Testing".length(), "Development");
+        }
+
+        System.out.println(sb6);
+
+        //8.remove duplicate word
+        String resume = "Java SQL Java Spring SQL Hibernate";
+
+        String[] words = resume.split("\\s+");
+
+        LinkedHashSet<String> set = new LinkedHashSet<>();
+
+        set.addAll(Arrays.asList(words));
+
+        StringBuffer sb7 = new StringBuffer();
+
+        for (String word : set) {
+            sb7.append(word).append(" ");
+        }
+
+        System.out.println( "Resume Skills: " + sb7.toString().trim());
+
+        //9.interview confirm
+
+        StringBuffer sb8 = new StringBuffer();
+
+        sb8.append("Dear Arun,\n");
+        sb8.append("Your interview has been scheduled.\n");
+        sb8.append("Date: 25-12-2026\n");
+        sb8.append("Time: 10:00 AM\n");
+        sb8.append("Location: Chennai\n");
+        sb8.append("Thank you.");
+
+        System.out.println(sb8);
+
+        //10.password
+        String password = "Java@123";
+
+        StringBuffer sb9 = new StringBuffer(password);
+
+        for (int i = 0; i < sb9.length(); i++) {
+            sb9.setCharAt(i, '*');
+        }
+
+        System.out.println("Password: " + sb9);
+
+        //11.custom name rev
+        StringBuffer sb10 = new StringBuffer("Arun");
+
+        sb10.reverse();
+
+        System.out.println("Reversed Name: " + sb10);
+
+        //12.order id
+        String prefix = "ORD";
+        int year1 = 2026;
+        int orderNumber = 1001;
+
+        StringBuffer sb11 = new StringBuffer();
+
+        sb11.append(prefix)
+                .append("-")
+                .append(year1)
+                .append("-")
+                .append(orderNumber);
+
+        System.out.println("Order ID: " + sb11);
+        //13.chat message
+        String sender = "mani";
+        String message = "Hello Team";
+        String time = "10:30 AM";
+
+        StringBuffer sb12 = new StringBuffer();
+
+        sb12.append("[")
+                .append(time)
+                .append("] ")
+                .append(sender)
+                .append(": ")
+                .append(message);
+
+        System.out.println(sb12);
+
+        //14.wepsite
+        String protocol = "https://";
+        String domain1 = "example.com";
+        String page = "employees";
+
+        StringBuffer sb13 = new StringBuffer();
+
+        sb13.append(protocol)
+                .append(domain1)
+                .append("/")
+                .append(page);
+
+        System.out.println("Website URL: " + sb13);
+
+        //15.query
+        String table = "employees";
+        String department = "IT";
+
+        StringBuffer sb14 = new StringBuffer();
+
+        sb14.append("SELECT * FROM ")
+                .append(table)
+                .append(" WHERE department = ?");
+
+        System.out.println("SQL Query: " + sb14);
+        System.out.println("Department Parameter: " + department);
+
+        //16.country code
+
+        StringBuffer sb15 = new StringBuffer("9876543210");
+
+        sb15.insert(0, "+91");
+
+        System.out.println("Mobile: " + sb15);
+
+        //17.space remove
+
+        String name2 = "   mani kan dan   ";
+
+        String[] words2 = name2.trim().split("\\s+");
+
+        StringBuffer sb16 = new StringBuffer();
+
+        for (String word : words2) {
+            if (sb16.length() > 0) {
+                sb.append(" ");
+            }
+            sb16.append(word);
+        }
+
+        System.out.println("Customer Name: " + sb16);
+
+        //18.new company name
+
+        StringBuffer sb17 =
+                new StringBuffer("Welcome to Kmclinic Company");
+
+        String oldName = "Kmclinic";
+        String newName = "Tridin";
+
+        int start1 = sb17.indexOf(oldName);
+
+        if (start1 != -1) {
+            sb17.replace(start1, start1 + oldName.length(), newName);
+        }
+
+        System.out.println(sb17);
+
+        //19.emp joining cofirmation
+
+        String name3 = "manikandan";
+        String designation = "Java Developer";
+        String company3 = "Tridin Software";
+        String joiningDate = "01-01-2027";
+
+        StringBuffer sb18 = new StringBuffer();
+
+        sb18.append("EMPLOYEE JOINING CONFIRMATION LETTER\n\n");
+
+        sb18.append("Dear ").append(name).append(",\n\n");
+
+        sb18.append("We are pleased to confirm your joining as ")
+                .append(designation)
+                .append(" at ")
+                .append(company)
+                .append(".\n");
+
+        sb18.append("Joining Date: ")
+                .append(joiningDate)
+                .append("\n\n");
+
+        sb18.append("We welcome you to our organisation.\n\n");
+
+        sb18.append("Regards,\n");
+        sb18.append("HR Department");
+
+        System.out.println(sb18);
+
+        //20.emp reg
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Employee Name: ");
+        String name4 = sc.nextLine();
+
+        System.out.print("Enter Employee ID: ");
+        String id = sc.nextLine();
+
+        System.out.print("Enter Department: ");
+        String department4 = sc.nextLine();
+
+        System.out.print("Enter Email: ");
+        String email = sc.nextLine();
+
+        System.out.print("Enter Mobile Number: ");
+        String mobile4 = sc.nextLine();
+
+        StringBuffer sb19 = new StringBuffer();
+
+        sb19.append("\n===== EMPLOYEE REGISTRATION =====\n");
+
+        sb19.append("Employee Name : ").append(name4).append("\n");
+        sb19.append("Employee ID   : ").append(id).append("\n");
+        sb19.append("Department    : ").append(department4).append("\n");
+        sb19.append("Email         : ").append(email).append("\n");
+        sb19.append("Mobile Number : ").append(mobile4).append("\n");
+
+        sb19.append("=================================\n");
+
+        System.out.println(sb19);
+
+        sc.close();
+}
+    }
